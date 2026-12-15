@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shazatul Rania | Business Intelligence &amp; Data Analyst Portfolio</title>
+  <meta name="description" content="Business Intelligence &amp; Data Analyst portfolio of Shazatul Rania binti Azman. Enterprise telco experience at Maxis, Microsoft Certified Power BI Data Analyst Associate (PL-300), UKM Statistics Honours (CGPA 3.50)." />
+  <meta property="og:title" content="Shazatul Rania | Business Intelligence &amp; Data Analyst Portfolio" />
+  <meta property="og:description" content="Enterprise telco BI experience at Maxis, Microsoft PL-300 Certified, SARIMA &amp; XGBoost forecasting, and published NLP survey research." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/shazatul_rania.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1917'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF8F5' font-family='Georgia,serif' font-size='28' font-weight='600'%3ESR%3C/text%3E%3C/svg%3E" />
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: {
+              50: '#FAF8F5',
+              100: '#F4F1EA',
+              200: '#E7E2DA',
+              300: '#D6D0C4',
+              400: '#A8A29E',
+              500: '#78716C',
+              600: '#57534E',
+              700: '#44403C',
+              800: '#292524',
+              900: '#1C1917'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261215" />
+</head>
+<body class="bg-[#FAF8F5] text-stone-900 antialiased selection:bg-stone-800 selection:text-white">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 flex items-center gap-3 px-5 py-3 rounded-xl bg-stone-900 text-stone-100 shadow-2xl opacity-0 pointer-events-none translate-y-4 transition-all duration-300">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toast-message" class="text-sm font-medium">Copied to clipboard!</span>
+  </div>
+
+  <!-- Top Sticky Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-40 bg-[#FAF8F5]/90 backdrop-blur-md border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="#" class="text-lg font-bold tracking-tight text-stone-900 flex items-center gap-2 group">
+          <span class="w-8 h-8 rounded-lg bg-stone-900 flex items-center justify-center text-white font-mono font-bold text-xs shadow-sm">SR</span>
+          <span class="font-serif-heading font-semibold text-xl tracking-normal text-stone-900">Shazatul Rania</span>
+        </a>
+        <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono font-medium bg-stone-200/70 text-stone-700 border border-stone-300">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 pulse-dot"></span>
+          PL-300 Certified
+        </span>
+      </div>
+
+      <!-- Desktop Links -->
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-stone-600">
+        <a href="#projects" class="hover:text-stone-900 transition-colors">Projects</a>
+        <a href="#experience" class="hover:text-stone-900 transition-colors">Experience</a>
+        <a href="#education" class="hover:text-stone-900 transition-colors">Education</a>
+        <a href="#leadership" class="hover:text-stone-900 transition-colors">Leadership</a>
+        <a href="#skills" class="hover:text-stone-900 transition-colors">Skills & Badges</a>
+        <a href="#contact" class="hover:text-stone-900 transition-colors">Contact</a>
+      </div>
+
+      <!-- Header Action Buttons (Moved to Hero) -->
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-stone-600 hover:text-stone-900 hover:bg-stone-200/60 focus:outline-none">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 bg-[#FAF8F5] border-b border-stone-200 space-y-2">
+      <a href="#projects" class="block text-sm text-stone-700 hover:text-stone-900 py-1">Projects</a>
+      <a href="#experience" class="block text-sm text-stone-700 hover:text-stone-900 py-1">Experience</a>
+      <a href="#education" class="block text-sm text-stone-700 hover:text-stone-900 py-1">Education</a>
+      <a href="#leadership" class="block text-sm text-stone-700 hover:text-stone-900 py-1">Leadership</a>
+      <a href="#skills" class="block text-sm text-stone-700 hover:text-stone-900 py-1">Skills & Badges</a>
+      <a href="#contact" class="block text-sm text-stone-700 hover:text-stone-900 py-1">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="pt-28 pb-16 md:pt-36 md:pb-20 border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col-reverse md:flex-row md:items-start md:justify-between gap-8 md:gap-12">
+        
+        <div class="max-w-2xl">
+          <!-- Status Indicator -->
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-mono mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-600 pulse-dot"></span>
+            <span>Open to Business Intelligence Analyst/Data Analyst roles - Kuala Lumpur, Selangor &amp; Kuantan</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif text-stone-900 leading-[1.15] mb-6">
+            I turn messy business data into decisions someone can act on.
+          </h1>
+
+          <p class="text-base sm:text-lg text-stone-600 leading-relaxed mb-8">
+            Hi, I'm <strong class="text-stone-900 font-semibold">Shazatul Rania</strong>, an aspiring Business Intelligence Analyst/Data Analyst with a <strong class="text-stone-900 font-semibold">B.Sc. (Hons) in Statistics from Universiti Kebangsaan Malaysia (CGPA 3.50)</strong> and certified as a <strong class="text-stone-900 font-semibold">Microsoft Power BI Data Analyst Associate (PL-300)</strong>. Experienced in analyzing 10,000+ rows of enterprise telecommunications data at <strong class="text-stone-900 font-semibold">Maxis</strong>, building predictive machine learning models, and translating complex numbers into clear business recommendations.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 mb-10">
+            <a href="#projects" class="px-5 py-2.5 rounded-lg bg-stone-900 hover:bg-stone-800 text-white font-medium text-xs shadow-sm transition-all flex items-center gap-2">
+              <span>Explore Projects</span>
+            </a>
+            <button onclick="openResumeModal()" class="px-4 py-2.5 rounded-lg bg-white hover:bg-stone-100 text-stone-800 font-medium text-xs border border-stone-300 transition-all flex items-center gap-2 cursor-pointer shadow-sm">
+              <i data-lucide="file-text" class="w-3.5 h-3.5 text-stone-500"></i>
+              <span>View Resume</span>
+            </button>
+            <a href="assets/docs/Shazatul_Rania_Resume.pdf?v=20261215" download="Shazatul_Rania_Resume.pdf" class="px-4 py-2.5 rounded-lg bg-white hover:bg-stone-100 text-stone-800 font-medium text-xs border border-stone-300 transition-all flex items-center gap-2 shadow-sm">
+              <i data-lucide="download" class="w-3.5 h-3.5 text-stone-500"></i>
+              <span>Download Resume (PDF)</span>
+            </a>
+            <a href="https://www.linkedin.com/in/shazatulraniaazman" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-white hover:bg-stone-100 text-stone-700 border border-stone-300 transition-all flex items-center justify-center shadow-sm" title="LinkedIn Profile">
+              <svg class="w-4 h-4 text-[#0A66C2] fill-current inline-block" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45c-.89 0-1.61.72-1.61 1.61 0 .88.72 1.61 1.61 1.61.89 0 1.62-.73 1.62-1.61 0-.89-.73-1.61-1.62-1.61Z"/></svg>
+            </a>
+            <button onclick="copyToClipboard('rania.azman11@gmail.com', 'Email Address')" class="p-2.5 rounded-lg bg-white hover:bg-stone-100 text-stone-700 border border-stone-300 transition-all shadow-sm" title="Copy Email: rania.azman11@gmail.com">
+              <i data-lucide="mail" class="w-4 h-4 text-stone-600"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Profile Picture (Top Corner) -->
+        <div class="flex-shrink-0 self-start">
+          <div class="relative w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44 rounded-2xl overflow-hidden border-2 border-stone-300/80 shadow-md bg-stone-100">
+            <img src="assets/img/shazatul_rania.png" alt="Shazatul Rania binti Azman" class="w-full h-full object-cover object-top" />
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Quick Metrics Bar -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6 border-t border-stone-200 font-mono text-xs">
+          <div>
+            <div class="text-2xl font-bold text-stone-900">PL-300</div>
+            <div class="text-stone-500 mt-0.5">Microsoft Certified Analyst</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-stone-900">4 Projects</div>
+            <div class="text-stone-500 mt-0.5">Covering telco, ML & research</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-stone-900">8</div>
+            <div class="text-stone-500 mt-0.5">Certificates & credentials achieved</div>
+          </div>
+        </div>
+      </div>
+  </header>
+
+  <!-- Four Projects Section (Matching User Image Specification) -->
+  <section id="projects" class="py-16 md:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Title with Thin Divider Line -->
+      <div class="border-b border-stone-300 pb-5 mb-12">
+        <h2 class="text-3xl sm:text-4xl font-serif text-stone-900 font-normal tracking-tight">
+          Four projects, four ways of working with data
+        </h2>
+      </div>
+
+      <div class="space-y-16">
+        
+        <!-- PROJECT 1: MAXIS BUSINESS PERFORMANCE ANALYTICS -->
+        <article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start border-b border-stone-200 pb-16">
+          
+          <!-- Left Column: Title & Metadata -->
+          <div class="md:col-span-5 pr-0 md:pr-4">
+            <div class="text-xs font-mono text-stone-500 uppercase tracking-wide">
+              Internship / Product analytics
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium leading-snug mt-2 mb-2">
+              Business Performance Analytics
+            </h3>
+            <div class="text-xs font-mono text-stone-500">
+              Maxis Broadband Sdn. Bhd. · Roaming portfolio
+            </div>
+          </div>
+
+          <!-- Right Column: Brief, Bullets, Tags, Confidentiality, Link -->
+          <div class="md:col-span-7 space-y-4">
+            <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+              Analysed performance across international roaming products, customers, countries, and revenue indicators — translating operational data into insight that supports ongoing business monitoring.
+            </p>
+
+            <ul class="space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Tracked monthly KPI and revenue performance against targets for 2026</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Evaluated roaming-product performance and customer usage behaviour</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Analysed profitability for roaming products and countries travelled</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Conducted competitor and market analysis</span>
+              </li>
+            </ul>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="project-tag">KPI Analysis</span>
+              <span class="project-tag">Power BI</span>
+              <span class="project-tag">Dashboard Development</span>
+              <span class="project-tag">Profit Analysis</span>
+              <span class="project-tag">Customer Analytics</span>
+              <span class="project-tag">Market Research</span>
+            </div>
+
+            <!-- Confidentiality Callout -->
+            <div class="border-l-2 border-[#B45309] pl-3.5 py-0.5 text-xs italic text-stone-600">
+              Company data, dashboards, and figures are excluded for confidentiality. The case study covers methodology and approach.
+            </div>
+
+            <!-- Action Button -->
+            <div class="pt-1">
+              <button onclick="openCaseStudyModal('maxis')" class="text-stone-900 font-semibold text-sm underline underline-offset-4 hover:text-stone-600 transition-colors cursor-pointer">
+                View case study
+              </button>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- PROJECT 2: MDIT x DOSM DATATHON 2025 -->
+        <article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start border-b border-stone-200 pb-16">
+          
+          <!-- Left Column -->
+          <div class="md:col-span-5 pr-0 md:pr-4">
+            <div class="text-xs font-mono text-stone-500 uppercase tracking-wide">
+              Datathon / Predictive analytics
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium leading-snug mt-2 mb-2">
+              MDIT x DOSM Datathon 2025
+            </h3>
+            <div class="text-xs font-mono text-stone-500">
+              Malaysia Data Innovation Talent · National datathon
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="md:col-span-7 space-y-4">
+            <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+              Analysed healthcare expenditure, cost of living, and poverty data from national datasets to identify socioeconomic vulnerability patterns, then built a classification model and dashboard to make the findings usable for policy decisions.
+            </p>
+
+            <ul class="space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Analysed healthcare expenditure, cost of living, and poverty data to identify vulnerability patterns</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Built and compared machine learning models to classify poverty risk</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>XGBoost achieved the strongest classification performance</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Developed an interactive Power BI dashboard to visualise poverty trends, model outputs, and policy simulation results</span>
+              </li>
+            </ul>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="project-tag">Power BI</span>
+              <span class="project-tag">XGBoost</span>
+              <span class="project-tag">Classification</span>
+              <span class="project-tag">Policy Analytics</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiYmQxOWQyNTAtOWRkYi00YWM2LWJkNWQtMDc3ZDM2NWY1NGVmIiwidCI6IjdhODU3ZTA5LWQ5YWQtNDNkMi04OTNlLTMyMTVkZGRkM2EzYiIsImMiOjEwfQ%3D%3D" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-stone-900 font-semibold text-sm underline underline-offset-4 hover:text-emerald-700 transition-colors">
+                <span>Interactive Power BI dashboard</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button onclick="openCaseStudyModal('dosm')" class="text-stone-900 font-semibold text-sm underline underline-offset-4 hover:text-stone-600 transition-colors cursor-pointer">
+                View case study
+              </button>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- PROJECT 3: TIME SERIES ENERGY DEMAND FORECASTING -->
+        <article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start border-b border-stone-200 pb-16">
+          
+          <!-- Left Column -->
+          <div class="md:col-span-5 pr-0 md:pr-4">
+            <div class="text-xs font-mono text-stone-500 uppercase tracking-wide">
+              Academic / Time series & machine learning
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium leading-snug mt-2 mb-2">
+              Electricity Consumption Forecasting
+            </h3>
+            <div class="text-xs font-mono text-stone-500">
+              Final Year Project · UKM Statistics
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="md:col-span-7 space-y-4">
+            <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+              Built and compared econometric time series models (SARIMA) and gradient boosted machine learning (XGBoost) in R to forecast monthly sectoral power demand, delivering high forecasting precision across national grid consumer sectors.
+            </p>
+
+            <ul class="space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Built and compared SARIMA and XGBoost forecasting models in R across 2 national energy sectors</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Achieved 4.82% and 5.93% MAPE across 2 national energy sectors, outperforming all competing SARIMA, SARIMAX, and XGBoost variants</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Executed full statistical pipeline: cleaning, seasonal decomposition (STL), and ADF stationarity testing</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Optimised hyperparameter tuning in R to maximize generalization across multi-month forecasts</span>
+              </li>
+            </ul>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="project-tag">R Language</span>
+              <span class="project-tag">SARIMA</span>
+              <span class="project-tag">XGBoost</span>
+              <span class="project-tag">Time Series</span>
+              <span class="project-tag">Stationarity Testing</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <a href="https://github.com/raniazman/FYP-Shazatul-Rania" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-stone-900 font-semibold text-sm underline underline-offset-4 hover:text-emerald-700 transition-colors">
+                <span>GitHub repository</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button onclick="openCaseStudyModal('energy')" class="text-stone-900 font-semibold text-sm underline underline-offset-4 hover:text-stone-600 transition-colors cursor-pointer">
+                View case study
+              </button>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- PROJECT 4: STATS-PRENEURSHIP RESEARCH & NLP -->
+        <article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+          
+          <!-- Left Column -->
+          <div class="md:col-span-5 pr-0 md:pr-4">
+            <div class="text-xs font-mono text-stone-500 uppercase tracking-wide">
+              Published Research / NLP & Survey statistics
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium leading-snug mt-2 mb-2">
+              Stats-Preneurship: Impact Assessment
+            </h3>
+            <div class="text-xs font-mono text-stone-500">
+              Published Research · Jurnal Personalia Pelajar 2026
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="md:col-span-7 space-y-4">
+            <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+              Conducted an empirical impact assessment and Natural Language Processing (NLP) sentiment analysis to evaluate entrepreneurial training efficacy and speaker perception, published in a peer-reviewed academic journal.
+            </p>
+
+            <ul class="space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Conducted survey of 116 participants, achieving at least 4.7/5.0 satisfaction score across all program metrics</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Analysed speaker effectiveness via Likert-scale feedback, confirming 4.7+/5.0 average perception rating</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Performed NLP sentiment analysis on participant feedback, classifying 95% of comments as positive</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-stone-400 select-none">-</span>
+                <span>Published peer-reviewed research findings in Jurnal Personalia Pelajar 2026</span>
+              </li>
+            </ul>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="project-tag">NLP Sentiment</span>
+              <span class="project-tag">Survey Analytics</span>
+              <span class="project-tag">Likert Scaling</span>
+              <span class="project-tag">Academic Publishing</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <a href="assets/docs/07-SHAZATUL-RANIA-AZMAN-FST.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-stone-900 font-semibold text-sm underline underline-offset-4 hover:text-emerald-700 transition-colors">
+                <span>Read article (PDF)</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button onclick="openCaseStudyModal('stats')" class="text-stone-900 font-semibold text-sm underline underline-offset-4 hover:text-stone-600 transition-colors cursor-pointer">
+                View case study
+              </button>
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Selected Highlights Section -->
+  <section id="highlights" class="py-16 bg-[#F4F1EA] border-y border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-mono text-stone-500 uppercase tracking-wider">Profile Overview</span>
+        <h2 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium mt-1">
+          Selected Highlights
+        </h2>
+        <p class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed">
+          Verified credentials, applied analytics, and peer-reviewed research across telecommunications, forecasting, and business intelligence.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono text-emerald-700 font-semibold mb-2">01 / ENTERPRISE DATA</div>
+            <h3 class="text-base font-serif font-bold text-stone-900 mb-2">Telecom Data at Scale</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              Consolidated and automated <strong>10,000+ raw data rows</strong> at Maxis Broadband, replacing manual spreadsheets with automated star-schema Power BI tracking.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] font-mono text-stone-600">
+            <button onclick="openCaseStudyModal('maxis')" class="hover:text-emerald-700 underline underline-offset-2 text-stone-700 font-semibold cursor-pointer">
+              Maxis case study →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono text-sky-700 font-semibold mb-2">02 / CERTIFIED EXPERTISE</div>
+            <h3 class="text-base font-serif font-bold text-stone-900 mb-2">Microsoft PL-300 Certified</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              Official <strong>Power BI Data Analyst Associate</strong> certification (Jan 2026). Hands-on with DAX, data modelling, and report governance.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] font-mono text-stone-600">
+            <a href="https://learn.microsoft.com/en-gb/users/shazatulraniabintiazman-1116/credentials/c6c65f7ebec9e474?ref=https%3A%2F%2Fwww.linkedin.com%2F" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 underline underline-offset-2 text-stone-700 font-semibold">
+              Verified by Microsoft, Jan 2026 ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono text-indigo-700 font-semibold mb-2">03 / ACADEMIC RIGOR</div>
+            <h3 class="text-base font-serif font-bold text-stone-900 mb-2">Statistics (CGPA 3.50)</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              UKM Statistics Honours graduate. Built <strong>SARIMA, SARIMAX, and XGBoost</strong> models on Malaysian monthly sectoral electricity data, achieving <strong>4.82%</strong> and <strong>5.93%</strong> MAPE across 2 sectors—outperforming all competing model variants.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-stone-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] font-mono text-stone-600">
+            <a href="https://github.com/raniazman/FYP-Shazatul-Rania" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 underline underline-offset-2 text-stone-700 font-semibold">
+              GitHub repo ↗
+            </a>
+            <span class="text-stone-300">·</span>
+            <a href="https://app.powerbi.com/view?r=eyJrIjoiYmQxOWQyNTAtOWRkYi00YWM2LWJkNWQtMDc3ZDM2NWY1NGVmIiwidCI6IjdhODU3ZTA5LWQ5YWQtNDNkMi04OTNlLTMyMTVkZGRkM2EzYiIsImMiOjEwfQ%3D%3D" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 underline underline-offset-2 text-stone-700 font-semibold">
+              Power BI dashboard ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono text-amber-700 font-semibold mb-2">04 / LEADERSHIP &amp; RESEARCH</div>
+            <h3 class="text-base font-serif font-bold text-stone-900 mb-2">Published Researcher</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              First author in <em>Jurnal Personalia Pelajar (2026)</em>. Directed a 100+ participant entrepreneurship program, securing an industry founder through cold outreach.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] font-mono text-stone-600">
+            <a href="assets/docs/07-SHAZATUL-RANIA-AZMAN-FST.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 underline underline-offset-2 text-stone-700 font-semibold">
+              Read published paper (PDF) ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Technical Skills & Credentials -->
+  <section id="skills" class="py-16 md:py-20 border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left: Skills Matrix (7 cols) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="text-xs font-mono text-stone-500 uppercase tracking-wider">Capabilities</span>
+            <h2 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium mt-1">Tools, Languages & Methods</h2>
+            <p class="text-xs sm:text-sm text-stone-600 mt-1">Grouped by how each tool is used — from dashboards to statistical modelling.</p>
+          </div>
+
+          <!-- Group 1 -->
+          <div class="bg-white p-5 rounded-xl border border-stone-200 shadow-sm space-y-2.5">
+            <div>
+              <span class="text-xs font-mono font-bold text-stone-900 uppercase">Business Intelligence & Dashboards</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="project-tag">Microsoft Power BI</span>
+              <span class="project-tag">DAX Measures & Variables</span>
+              <span class="project-tag">Power Query ETL</span>
+              <span class="project-tag">Data Modelling</span>
+              <span class="project-tag">Microsoft Excel (Advanced, Pivot, VLOOKUP)</span>
+              <span class="project-tag">Microsoft Automation</span>
+              <span class="project-tag">Executive PowerPoint Reporting</span>
+            </div>
+          </div>
+
+          <!-- Group 2 -->
+          <div class="bg-white p-5 rounded-xl border border-stone-200 shadow-sm space-y-2.5">
+            <div>
+              <span class="text-xs font-mono font-bold text-stone-900 uppercase">Languages & Data Querying</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="project-tag">SQL</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">R Language (Time Series, Tidyverse)</span>
+              <span class="project-tag">Pandas & NumPy</span>
+              <span class="project-tag">Jupyter Notebook</span>
+              <span class="project-tag">GitHub</span>
+            </div>
+          </div>
+
+          <!-- Group 3 -->
+          <div class="bg-white p-5 rounded-xl border border-stone-200 shadow-sm space-y-2.5">
+            <div>
+              <span class="text-xs font-mono font-bold text-stone-900 uppercase">Statistical Modeling & Data Mining</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="project-tag">SARIMAX Forecasting</span>
+              <span class="project-tag">XGBoost</span>
+              <span class="project-tag">Model Evaluation Metrics (MAPE, RMSE, MAE)</span>
+              <span class="project-tag">Isolation Forest</span>
+              <span class="project-tag">Local Outlier Factor</span>
+              <span class="project-tag">Cross-Correlation Function</span>
+              <span class="project-tag">ADF & KPSS Stationarity Testing</span>
+              <span class="project-tag">Regression Analysis</span>
+              <span class="project-tag">Multivariate Analysis</span>
+              <span class="project-tag">NLP Sentiment Analysis</span>
+            </div>
+          </div>
+
+          <!-- Group 4 -->
+          <div class="bg-white p-5 rounded-xl border border-stone-200 shadow-sm space-y-2.5">
+            <div>
+              <span class="text-xs font-mono font-bold text-stone-900 uppercase">Commercial & Professional Acumen</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="project-tag">KPI Monitoring</span>
+              <span class="project-tag">Competitor Benchmarking</span>
+              <span class="project-tag">Revenue & Margin Monitoring</span>
+              <span class="project-tag">Stakeholder Presentation</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Verified Credentials Shelf (5 cols) -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-mono text-stone-500 uppercase tracking-wider">Credentials Shelf</span>
+            <h2 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium mt-1">Verified Certifications</h2>
+            <p class="text-xs sm:text-sm text-stone-600 mt-1">Recognized industry and technical credentials.</p>
+          </div>
+
+          <div class="space-y-3">
+            
+            <!-- Credential 1 (Featured) -->
+            <div class="bg-white p-4 rounded-xl border border-stone-300 shadow-sm flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 flex items-center justify-center flex-shrink-0 mt-0.5 font-mono text-xs font-bold">
+                MS
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between text-xs font-mono">
+                  <span class="font-bold text-emerald-800">MICROSOFT</span>
+                  <span class="text-stone-400">Jan 2026</span>
+                </div>
+                <h4 class="text-sm font-semibold text-stone-900 mt-0.5">Power BI Data Analyst Associate (PL-300)</h4>
+                <p class="text-xs text-stone-500 mt-1 leading-normal">Official Microsoft Associate credential verifying enterprise data modeling, DAX, and BI architecture.</p>
+                <div class="mt-2.5 pt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+                  <span class="text-stone-500">ID: <span class="text-stone-800 font-semibold" id="cred-id-pl300">C6C65F7EBEC9E474</span> &nbsp;·&nbsp; Cert: <span class="text-stone-800 font-semibold">F6E3A1-CB9A00</span></span>
+                  <a href="https://learn.microsoft.com/en-gb/users/shazatulraniabintiazman-1116/credentials/c6c65f7ebec9e474?ref=https%3A%2F%2Fwww.linkedin.com%2F" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-stone-900 hover:text-emerald-700 font-semibold underline underline-offset-2 cursor-pointer">
+                    Show certificate ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Credential 2 -->
+            <div class="bg-white p-3.5 rounded-xl border border-stone-200 shadow-sm flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-stone-100 border border-stone-200 text-stone-700 flex items-center justify-center flex-shrink-0 mt-0.5 font-mono text-xs">
+                SQL
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between text-xs font-mono">
+                  <span class="text-stone-600 font-semibold">MICROSOFT</span>
+                  <span class="text-stone-400">Jul 2026</span>
+                </div>
+                <h4 class="text-xs font-semibold text-stone-900">SQL Foundations</h4>
+                <div class="mt-2 pt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+                  <span class="text-stone-500">Credential ID: <span class="text-stone-800 font-medium" id="cred-id-sql">QQ0JNJ2OYOPW</span></span>
+                  <a href="https://www.coursera.org/account/accomplishments/verify/QQ0JNJ2OYOPW" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-stone-900 hover:text-emerald-700 font-semibold underline underline-offset-2 cursor-pointer">
+                    Show certificate ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Credential 3 -->
+            <div class="bg-white p-3.5 rounded-xl border border-stone-200 shadow-sm flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-stone-100 border border-stone-200 text-stone-700 flex items-center justify-center flex-shrink-0 mt-0.5 font-mono text-xs">
+                IBM
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between text-xs font-mono">
+                  <span class="text-stone-600 font-semibold">IBM</span>
+                  <span class="text-stone-400">Jun 2026</span>
+                </div>
+                <h4 class="text-xs font-semibold text-stone-900">Introduction to Data Analytics Certificate</h4>
+                <div class="mt-2 pt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+                  <span class="text-stone-500">Credential ID: <span class="text-stone-800 font-medium" id="cred-id-ibm">ZQ9P1IWP1IHK</span></span>
+                  <a href="https://www.coursera.org/account/accomplishments/verify/ZQ9P1IWP1IHK" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-stone-900 hover:text-emerald-700 font-semibold underline underline-offset-2 cursor-pointer">
+                    Show certificate ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Credential 4 -->
+            <div class="bg-white p-3.5 rounded-xl border border-stone-200 shadow-sm flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-stone-100 border border-stone-200 text-stone-700 flex items-center justify-center flex-shrink-0 mt-0.5 font-mono text-xs">
+                PY
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between text-xs font-mono">
+                  <span class="text-stone-600 font-semibold">CAMBRIDGE PROFESSIONAL ACADEMY</span>
+                  <span class="text-stone-400">Dec 2023</span>
+                </div>
+                <h4 class="text-xs font-semibold text-stone-900">Certified Python Programmer</h4>
+                <div class="mt-2 pt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+                  <span class="text-stone-500">Credential ID: <span class="text-stone-800 font-medium" id="cred-id-py">109513</span></span>
+                  <a href="assets/docs/Shazatul_Rania_Cambridge_Python_Programmer.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-stone-900 hover:text-emerald-700 font-semibold underline underline-offset-2 cursor-pointer">
+                    Show certificate ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Credential 5 -->
+            <div class="bg-white p-3.5 rounded-xl border border-stone-200 shadow-sm flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-stone-100 border border-stone-200 text-stone-700 flex items-center justify-center flex-shrink-0 mt-0.5 font-mono text-xs">
+                AI
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between text-xs font-mono">
+                  <span class="text-stone-600 font-semibold">EDUREKA</span>
+                  <span class="text-stone-400">Aug 2026</span>
+                </div>
+                <h4 class="text-xs font-semibold text-stone-900">Claude AI and Prompting for Everyone</h4>
+                <div class="mt-2 pt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+                  <span class="text-stone-500">Credential ID: <span class="text-stone-800 font-medium" id="cred-id-ai">TMV2NTWCQX9Z</span></span>
+                  <a href="https://www.coursera.org/account/accomplishments/verify/TMV2NTWCQX9Z" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-stone-900 hover:text-emerald-700 font-semibold underline underline-offset-2 cursor-pointer">
+                    Show certificate ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Credential 6 -->
+            <div class="bg-white p-3.5 rounded-xl border border-stone-200 shadow-sm flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-stone-100 border border-stone-200 text-stone-700 flex items-center justify-center flex-shrink-0 mt-0.5 font-mono text-[10px] font-bold">
+                EDP
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between text-xs font-mono">
+                  <span class="text-stone-600 font-semibold">CADS AI & YAYASAN PENERAJU</span>
+                  <span class="text-stone-400">Jul 2023</span>
+                </div>
+                <h4 class="text-xs font-semibold text-stone-900">Certified Enterprise Data Practitioner (EDP)</h4>
+                <div class="mt-2 pt-2 border-t border-stone-100 flex items-center justify-end text-xs font-mono">
+                  <a href="assets/docs/Shazatul_Rania_CADS_Enterprise_Data_Practitioner.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-stone-900 hover:text-emerald-700 font-semibold underline underline-offset-2 cursor-pointer">
+                    Show certificate ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Separate Achievements Section -->
+          <div class="pt-6 border-t border-stone-200 space-y-4">
+            <div>
+              <span class="text-xs font-mono text-stone-500 uppercase tracking-wider">Honors & Recognition</span>
+              <h3 class="text-xl sm:text-2xl font-serif text-stone-900 font-medium mt-1">Achievements</h3>
+              <p class="text-xs sm:text-sm text-stone-600 mt-0.5">Competitive analytics awards and academic honors.</p>
+            </div>
+
+            <div class="space-y-3">
+              
+              <!-- Achievement 1: Top 5 Best Students -->
+              <div class="bg-white p-3.5 rounded-xl border border-stone-200 shadow-sm flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg bg-stone-100 border border-stone-200 text-stone-700 flex items-center justify-center flex-shrink-0 mt-0.5 font-mono text-xs">
+                  ★
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-center justify-between text-xs font-mono">
+                    <span class="text-stone-600 font-semibold">YAYASAN PENERAJU</span>
+                    <span class="text-stone-400">2022</span>
+                  </div>
+                  <h4 class="text-xs font-semibold text-stone-900">Top 5 Best Students</h4>
+                  <p class="text-xs text-stone-500 mt-0.5 leading-relaxed">Peneraju Karisma JPT 2022 · Academic excellence award</p>
+                  <div class="mt-2 pt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+                    <span class="text-stone-500">Award ID: <span class="text-stone-800 font-medium">TBKJ22/0128</span></span>
+                    <a href="assets/docs/Shazatul_Rania_Top_5_Best_Student_Award.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-stone-900 hover:text-emerald-700 font-semibold underline underline-offset-2 cursor-pointer">
+                      Show award ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Achievement 2: Consolation Prize -->
+              <div class="bg-white p-3.5 rounded-xl border border-stone-200 shadow-sm flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg bg-stone-100 border border-stone-200 text-stone-700 flex items-center justify-center flex-shrink-0 mt-0.5 font-mono text-xs">
+                  ★
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-center justify-between text-xs font-mono">
+                    <span class="text-stone-600 font-semibold">ISM & UKM</span>
+                    <span class="text-stone-400">2023</span>
+                  </div>
+                  <h4 class="text-xs font-semibold text-stone-900">Consolation Prize — Data Challenge 3.0</h4>
+                  <p class="text-xs text-stone-500 mt-0.5 leading-relaxed">National datathon · COVID-19 Socioeconomic Impact Analysis</p>
+                  <div class="mt-2 pt-2 border-t border-stone-100 flex items-center justify-end text-xs font-mono">
+                    <a href="assets/docs/Shazatul_Rania_Data_Challenge_3_Award.pdf?v=20261215b" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-stone-900 hover:text-emerald-700 font-semibold underline underline-offset-2 cursor-pointer">
+                      Show award ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 1: WORK EXPERIENCE -->
+  <section id="experience" class="py-16 md:py-20 border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-mono text-stone-500 uppercase tracking-wider">Professional Background</span>
+        <h2 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium mt-1">Work Experience</h2>
+      </div>
+
+      <div class="space-y-8">
+        <!-- Maxis Card -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl border border-stone-200 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+            <h3 class="text-lg font-serif font-bold text-stone-900">
+              Roaming Product Intern · <span class="font-sans font-normal text-stone-600">Maxis Broadband Sdn. Bhd.</span>
+            </h3>
+            <span class="text-xs font-mono text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md self-start sm:self-auto">Mar 2026 – Dec 2026</span>
+          </div>
+          <div class="text-xs font-mono text-stone-500 mb-4 flex flex-wrap items-center gap-2">
+            <span>Kuala Lumpur, Malaysia</span>
+            <span>·</span>
+            <span>International Roaming Department</span>
+          </div>
+
+          <!-- Bullet Points -->
+          <ul class="space-y-2 text-xs sm:text-sm text-stone-700 leading-relaxed my-5">
+            <li class="flex items-start gap-2">
+              <span class="text-stone-400 select-none">-</span>
+              <span>Conducted market research benchmarking Maxis roaming products against 2 key competitors on pricing, data offered, and countries covered, identifying competitive gaps and opportunities to strengthen product positioning.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-stone-400 select-none">-</span>
+              <span>Monitored 2026 roaming revenue and profitability by product and destination country, flagging underperforming markets to guide the team's go/no-go decisions on product and market strategy.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-stone-400 select-none">-</span>
+              <span>Built an interactive Power BI dashboard using multiple raw datasets with 10,000+ rows, replacing manual data cleaning and recalculation with an automated Power BI pipeline for revenue and KPI tracking.</span>
+            </li>
+          </ul>
+
+          <!-- Tags / Competency Pills -->
+          <div class="pt-4 border-t border-stone-100 flex flex-wrap items-center gap-2">
+            <span class="project-tag">Automated Power BI Pipeline</span>
+            <span class="project-tag">10,000+ Raw Rows</span>
+            <span class="project-tag">Profitability & Margin Analysis</span>
+            <span class="project-tag">Competitor Benchmarking</span>
+            <span class="project-tag">Go/No-Go Decision Modeling</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2: EDUCATION -->
+  <section id="education" class="py-16 md:py-20 border-b border-stone-200 bg-[#F4F1EA]/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-mono text-stone-500 uppercase tracking-wider">Academic Foundation</span>
+        <h2 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium mt-1">Education Background</h2>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Degree Card -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl border border-stone-200 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+            <h3 class="text-lg font-serif font-bold text-stone-900">
+              Bachelor of Science with Honours (Statistics)
+            </h3>
+            <span class="text-xs font-mono text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md self-start sm:self-auto">Oct 2022 – Aug 2026</span>
+          </div>
+          <div class="text-xs font-mono text-stone-600 mb-3 flex flex-wrap items-center gap-2.5">
+            <span class="font-medium text-stone-900">Universiti Kebangsaan Malaysia (UKM)</span>
+            <span>·</span>
+            <span>CGPA 3.50</span>
+            <span>·</span>
+            <span>MUET Band 4</span>
+          </div>
+
+          <!-- Coursework Tag Grid -->
+          <div class="pt-4 border-t border-stone-100">
+            <span class="text-xs font-mono text-stone-500 uppercase tracking-wider block mb-2.5">Core Coursework Modules</span>
+            <div class="flex flex-wrap gap-2">
+              <span class="project-tag font-medium bg-stone-50">Time Series Analysis</span>
+              <span class="project-tag font-medium bg-stone-50">Regression Analysis</span>
+              <span class="project-tag font-medium bg-stone-50">Multivariate Analysis</span>
+              <span class="project-tag font-medium bg-stone-50">Data Mining</span>
+              <span class="project-tag font-medium bg-stone-50">Data and Probability</span>
+              <span class="project-tag font-medium bg-stone-50">Introduction to Data Science</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Foundation Card -->
+        <div class="bg-white p-6 sm:p-7 rounded-2xl border border-stone-200 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+            <h3 class="text-base font-serif font-bold text-stone-900">
+              Foundation in Science
+            </h3>
+            <span class="text-xs font-mono text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md self-start sm:self-auto">Aug 2021 – Jun 2022</span>
+          </div>
+          <div class="text-xs font-mono text-stone-600 mt-1 flex flex-wrap items-center gap-2.5">
+            <span class="font-medium text-stone-900">Universiti Teknologi MARA (UiTM)</span>
+            <span>·</span>
+            <span>CGPA 3.89</span>
+            <span>·</span>
+            <span class="text-stone-500">Pre-University Science Pathway</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 3: LEADERSHIP & ACTIVITIES -->
+  <section id="leadership" class="py-16 md:py-20 border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-mono text-stone-500 uppercase tracking-wider">Campus & Extracurricular Impact</span>
+        <h2 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium mt-1">Leadership & Activities</h2>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Item 1: Programme Director -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl border border-stone-200 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+            <h3 class="text-lg font-serif font-bold text-stone-900">
+              Programme Director · <span class="font-sans font-normal text-stone-600">UKM Statistics Club</span>
+            </h3>
+            <span class="text-xs font-mono text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md self-start sm:self-auto">Sep 2024 – Oct 2024</span>
+          </div>
+          <div class="text-xs font-mono text-stone-500 mb-2 flex flex-wrap items-center gap-2">
+            <span class="text-stone-900 font-medium">Stats-Preneurship</span>
+            <span>·</span>
+            <span>100+ Participants</span>
+          </div>
+
+          <!-- Bullets -->
+          <ul class="space-y-2 text-xs sm:text-sm text-stone-700 leading-relaxed my-4">
+            <li class="flex items-start gap-2">
+              <span class="text-stone-400 select-none">-</span>
+              <span>Led end-to-end planning and execution of a 3-event entrepreneurship programme for 100+ participants, covering a design competition, merchandise sales, and a keynote talk.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-stone-400 select-none">-</span>
+              <span>Onboarded an industry founder as keynote speaker through cold outreach, elevating programme credibility and external industry exposure for attendees.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-stone-400 select-none">-</span>
+              <span>Managed programme operations by tracking budgets, vendor orders, and event timelines across 3 sessions, ensuring all deliverables were met on schedule.</span>
+            </li>
+          </ul>
+
+          <!-- Tags -->
+          <div class="pt-4 border-t border-stone-100 flex flex-wrap items-center gap-2">
+            <span class="project-tag">Event Operations</span>
+            <span class="project-tag">Keynote Outreach</span>
+            <span class="project-tag">Budget Tracking</span>
+            <span class="project-tag">100+ Attendees</span>
+          </div>
+        </div>
+
+        <!-- Item 2: Media and Publicity Executive -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl border border-stone-200 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+            <h3 class="text-lg font-serif font-bold text-stone-900">
+              Media and Publicity Executive · <span class="font-sans font-normal text-stone-600">UKM Statistics Club</span>
+            </h3>
+            <span class="text-xs font-mono text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md self-start sm:self-auto">Oct 2024 – Jun 2025</span>
+          </div>
+          <div class="text-xs font-mono text-stone-500 mb-2 flex flex-wrap items-center gap-2">
+            <span>Session 2024/2025</span>
+            <span>·</span>
+            <span>500+ Followers Managed</span>
+          </div>
+
+          <!-- Bullets -->
+          <ul class="space-y-2 text-xs sm:text-sm text-stone-700 leading-relaxed my-4">
+            <li class="flex items-start gap-2">
+              <span class="text-stone-400 select-none">-</span>
+              <span>Produced 10+ promotional contents using Canva and Capcut, driving measurable engagement growth across club social media platforms for all club’s programmes.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-stone-400 select-none">-</span>
+              <span>Oversaw content scheduling and publishing across 2 social media platforms, maintaining a consistent posting schedule to reach 500+ student followers throughout the academic year.</span>
+            </li>
+          </ul>
+
+          <!-- Tags -->
+          <div class="pt-4 border-t border-stone-100 flex flex-wrap items-center gap-2">
+            <span class="project-tag">Canva & CapCut Production</span>
+            <span class="project-tag">Content Scheduling</span>
+            <span class="project-tag">Social Engagement Growth</span>
+            <span class="project-tag">Audience Reach (500+ Followers)</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="pt-16 pb-12 bg-[#F4F1EA]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-stone-300">
+        
+        <div class="md:col-span-6 space-y-4">
+          <span class="text-xs font-mono text-stone-500 uppercase tracking-wider">Direct Connect</span>
+          <h2 class="text-2xl sm:text-3xl font-serif text-stone-900 font-medium">
+            Let’s discuss how I can contribute to your data team.
+          </h2>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            I am actively exploring Data Analyst, Business Intelligence, and Commercial Analytics opportunities in Kuala Lumpur and Selangor.
+          </p>
+
+          <div class="space-y-2 pt-2 text-xs font-mono">
+            <div class="flex items-center gap-2 text-stone-700">
+              <i data-lucide="map-pin" class="w-4 h-4 text-stone-500"></i>
+              <span>Sentul, Kuala Lumpur, Malaysia</span>
+            </div>
+            <div class="flex items-center gap-2 text-stone-700">
+              <i data-lucide="phone" class="w-4 h-4 text-stone-500"></i>
+              <a href="tel:+601132598969" class="hover:underline">+60 11-3259 8969</a>
+              <button onclick="copyToClipboard('+601132598969', 'Phone Number')" class="text-stone-500 hover:text-stone-900 underline ml-1">(Copy)</button>
+            </div>
+            <div class="flex items-center gap-2 text-stone-700">
+              <i data-lucide="mail" class="w-4 h-4 text-stone-500"></i>
+              <a href="mailto:rania.azman11@gmail.com" class="hover:underline">rania.azman11@gmail.com</a>
+              <button onclick="copyToClipboard('rania.azman11@gmail.com', 'Email Address')" class="text-stone-500 hover:text-stone-900 underline ml-1">(Copy)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-6 flex flex-col justify-between bg-white p-6 rounded-xl border border-stone-200">
+          <div>
+            <h3 class="text-sm font-serif font-bold text-stone-900 mb-1">Get In Touch</h3>
+            <p class="text-xs text-stone-500 mb-4">Direct professional links:</p>
+
+            <div class="space-y-2.5">
+              <a href="https://www.linkedin.com/in/shazatulraniaazman" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-3.5 rounded-lg bg-stone-50 hover:bg-stone-100 border border-stone-200 text-stone-800 text-xs font-medium flex items-center justify-between transition-colors">
+                <span class="flex items-center gap-2">
+                  <svg class="w-4 h-4 text-[#0A66C2] fill-current inline-block" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45c-.89 0-1.61.72-1.61 1.61 0 .88.72 1.61 1.61 1.61.89 0 1.62-.73 1.62-1.61 0-.89-.73-1.61-1.62-1.61Z"/></svg>
+                  <span>LinkedIn / in/shazatulraniaazman</span>
+                </span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-stone-400"></i>
+              </a>
+
+              <a href="https://wa.me/601132598969" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-3.5 rounded-lg bg-stone-50 hover:bg-stone-100 border border-stone-200 text-stone-800 text-xs font-medium flex items-center justify-between transition-colors">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
+                  <span>WhatsApp (+60 11-3259 8969)</span>
+                </span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-stone-400"></i>
+              </a>
+
+              <a href="assets/docs/Shazatul_Rania_Resume.pdf?v=20261215" download="Shazatul_Rania_Resume.pdf" class="w-full py-2.5 px-3.5 rounded-lg bg-stone-900 hover:bg-stone-800 text-white text-xs font-medium flex items-center justify-between transition-colors">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="download" class="w-4 h-4"></i>
+                  <span>Download Resume (PDF)</span>
+                </span>
+                <i data-lucide="arrow-down" class="w-3.5 h-3.5 text-stone-400"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="pt-4 mt-4 border-t border-stone-100 text-[11px] font-mono flex items-center justify-end">
+            <span class="text-emerald-700 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600 pulse-dot"></span>Immediate / Flexible Availability</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4">
+        <div>
+          &copy; 2026 Shazatul Rania binti Azman. All rights reserved.
+        </div>
+        <div class="font-mono text-[11px] text-stone-400">
+          Kuala Lumpur, Malaysia
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- CASE STUDY DETAILS MODAL (Opens on "View case study") -->
+  <div id="case-study-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 hidden modal-backdrop">
+    <div class="bg-white border border-stone-300 rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden animate-float-none">
+      
+      <!-- Modal Top Bar -->
+      <div class="px-6 py-4 bg-[#FAF8F5] border-b border-stone-200 flex items-center justify-between">
+        <div class="flex items-center gap-2 text-xs font-mono text-stone-600">
+          <i data-lucide="folder" class="w-4 h-4 text-stone-500"></i>
+          <span>Case Study Document</span>
+        </div>
+        <button onclick="closeCaseStudyModal()" class="p-1.5 rounded-lg text-stone-500 hover:text-stone-900 hover:bg-stone-200/60 transition-colors" title="Close modal (Esc)">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Modal Content Body -->
+      <div id="case-study-modal-content" class="flex-1 overflow-y-auto p-6 sm:p-8 bg-white">
+        <!-- Injected via JavaScript -->
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-3.5 bg-[#FAF8F5] border-t border-stone-200 flex items-center justify-between text-xs">
+        <span class="text-stone-500 font-mono">Press Escape to close</span>
+        <button onclick="closeCaseStudyModal()" class="px-4 py-1.5 rounded-lg bg-stone-900 text-white font-medium hover:bg-stone-800 transition-colors">
+          Done
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- RESUME PREVIEW MODAL -->
+  <div id="resume-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 hidden modal-backdrop">
+    <div class="bg-white border border-stone-300 rounded-2xl max-w-4xl w-full h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      
+      <div class="px-5 py-3.5 bg-[#FAF8F5] border-b border-stone-200 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="file-text" class="w-4 h-4 text-stone-600"></i>
+          <span class="text-sm font-semibold text-stone-900">Shazatul Rania - Resume.pdf</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <a href="assets/docs/Shazatul_Rania_Resume.pdf?v=20261215" download="Shazatul_Rania_Resume.pdf" class="px-3 py-1.5 rounded-lg bg-stone-900 hover:bg-stone-800 text-white text-xs font-medium flex items-center gap-1.5">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i> Download PDF
+          </a>
+          <button onclick="closeResumeModal()" class="p-1.5 rounded-lg text-stone-500 hover:text-stone-900 hover:bg-stone-200 transition-colors">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="flex-1 bg-stone-100 p-2">
+        <iframe src="assets/docs/Shazatul_Rania_Resume.pdf?v=20261215#toolbar=0" class="w-full h-full rounded border border-stone-200"></iframe>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- CERTIFICATE PREVIEW MODAL -->
+  <div id="cert-modal" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 hidden modal-backdrop">
+    <div class="bg-white border border-stone-300 rounded-2xl max-w-4xl w-full max-h-[94vh] flex flex-col shadow-2xl overflow-hidden animate-float-none">
+      
+      <!-- Modal Top Bar -->
+      <div class="px-5 py-3.5 bg-[#FAF8F5] border-b border-stone-200 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="award" class="w-4 h-4 text-emerald-700"></i>
+          <span id="cert-modal-title" class="text-sm font-semibold text-stone-900 font-serif truncate max-w-[280px] sm:max-w-md">Certificate Preview</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <a id="cert-modal-verify" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-mono font-medium inline-flex items-center gap-1.5 transition-colors">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Show certificate ↗
+          </a>
+          <a id="cert-modal-pdf" href="#" download class="hidden px-3 py-1.5 rounded-lg bg-stone-900 hover:bg-stone-800 text-white text-xs font-medium inline-flex items-center gap-1.5 transition-colors">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i> PDF
+          </a>
+          <button onclick="closeCertModal()" class="p-1.5 rounded-lg text-stone-500 hover:text-stone-900 hover:bg-stone-200 transition-colors" title="Close (Esc)">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Image / Content Body -->
+      <div id="cert-modal-body" class="flex-1 overflow-y-auto p-4 sm:p-6 bg-stone-100 flex flex-col items-center justify-center">
+        <!-- Injected via JavaScript -->
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-5 py-3 bg-[#FAF8F5] border-t border-stone-200 flex items-center justify-between text-xs">
+        <span class="text-stone-500 font-mono">Press Escape to close</span>
+        <button onclick="closeCertModal()" class="px-4 py-1.5 rounded-lg bg-stone-900 text-white font-medium hover:bg-stone-800 transition-colors">
+          Close
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/app.js?v=20261215b"></script>
+</body>
+</html>
